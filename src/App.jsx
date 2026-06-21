@@ -262,7 +262,6 @@ export default function App() {
         responseText = 'Contact Options:\n' +
           '  Email: riyapradha1021@gmail.com\n' +
           '  Alt Email: riyap2023@gift.edu.in\n' +
-          '  Mobile: +91 9931808670\n' +
           '  LinkedIn: https://www.linkedin.com/in/riya-pradhan-b7a6b5352';
         break;
       case 'theme':
@@ -813,18 +812,6 @@ export default function App() {
             <div className="contact-card-item">
               <div className="contact-card-icon">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-              </div>
-              <div className="contact-card-text">
-                <p>Mobile Number</p>
-                <p>+91 9931808670</p>
-              </div>
-            </div>
-
-            <div className="contact-card-item">
-              <div className="contact-card-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                   <rect x="2" y="9" width="4" height="12"></rect>
                   <circle cx="4" cy="4" r="2"></circle>
@@ -940,7 +927,6 @@ export default function App() {
                     <div className="cv-subtitle">AI Developer & Full-Stack Web Developer</div>
                     <div className="cv-contact-details">
                       <p>Address: Somaraidih, Chakradharpur, Jharkhand, 833102</p>
-                      <p>Mob No: +91 9931808670</p>
                       <p>Email: <a href="mailto:riyapradha1021@gmail.com">riyapradha1021@gmail.com</a> | <a href="mailto:riyap2023@gift.edu.in">riyap2023@gift.edu.in</a></p>
                       <p>LinkedIn: <a href="https://www.linkedin.com/in/riya-pradhan-b7a6b5352" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/riya-pradhan-b7a6b5352</a></p>
                     </div>
