@@ -71,11 +71,20 @@ const projects = [
     githubUrl: 'https://github.com/riya-pradhan'
   },
   {
+    title: 'OpenClaw Clone',
+    description: 'A modern recreation of the Captain Claw game engine built using Bun, featuring custom AI agents for automated playtesting and gameplay pathfinding.',
+    category: 'ai',
+    tech: ['Bun', 'JavaScript', 'AI Agents', 'Game Loop'],
+    image: '/assets/openclaw.png',
+    deployUrl: '',
+    githubUrl: 'https://github.com/riya-pradhan'
+  },
+  {
     title: 'TBSL Corporate Chatbot',
     description: 'Designed and developed an automated Chatbot solution for Tata Bluescope to manage customer queries and streamline internal employee requests.',
     category: 'ai',
     tech: ['Python', 'NLP', 'Flask', 'NLTK', 'Chatbot API'],
-    image: '',
+    image: '/assets/chatbot.png',
     deployUrl: '',
     githubUrl: 'https://github.com/riya-pradhan'
   },
@@ -84,25 +93,7 @@ const projects = [
     description: 'Built a smart attendance tracker using OpenCV, DeepFace, Flask, and TensorFlow for real-time face matching and automated CSV logs reporting.',
     category: 'ai',
     tech: ['Python', 'OpenCV', 'DeepFace', 'Flask', 'TensorFlow'],
-    image: '',
-    deployUrl: '',
-    githubUrl: 'https://github.com/riya-pradhan'
-  },
-  {
-    title: 'Smart Blind Stick',
-    description: 'Arduino Uno based assistive device featuring ultrasonic obstacle detection, voice module warning, and safety alerts for visually impaired users.',
-    category: 'iot',
-    tech: ['Arduino Uno', 'Ultrasonic Sensors', 'Buzzer', 'Microcontroller'],
-    image: '',
-    deployUrl: '',
-    githubUrl: 'https://github.com/riya-pradhan'
-  },
-  {
-    title: 'Home Security Alarm System',
-    description: 'Designed an Arduino-powered home alarm system utilizing PIR motion sensors, alarm buzzer elements, and safety trip triggers.',
-    category: 'iot',
-    tech: ['Arduino Uno', 'PIR Motion Sensor', 'Buzzer', 'Embedded Systems'],
-    image: '',
+    image: '/assets/attendance.png',
     deployUrl: '',
     githubUrl: 'https://github.com/riya-pradhan'
   }
@@ -251,6 +242,7 @@ export default function App() {
           '  - PasteIt (Digital Notepad) -> Deploy link: https://web-production-a6194.up.railway.app\n' +
           '  - DineConnect (Restaurant Delivery) -> React, Node.js, Socket.IO\n' +
           '  - Gamified-College Learning Platform -> React, Node.js, JWT, Redis\n' +
+          '  - OpenClaw Clone -> Bun, JavaScript, AI Agents\n' +
           '  - TBSL Corporate Chatbot -> Python, Flask, NLP\n' +
           '  - AI Face Attendance Tracker -> TensorFlow, OpenCV, DeepFace';
         break;
@@ -598,7 +590,6 @@ export default function App() {
           <button onClick={() => setFilter('all')} className={`filter-btn ${filter === 'all' ? 'active' : ''}`}>All</button>
           <button onClick={() => setFilter('fullstack')} className={`filter-btn ${filter === 'fullstack' ? 'active' : ''}`}>Web & Full-Stack</button>
           <button onClick={() => setFilter('ai')} className={`filter-btn ${filter === 'ai' ? 'active' : ''}`}>AI & Chatbots</button>
-          <button onClick={() => setFilter('iot')} className={`filter-btn ${filter === 'iot' ? 'active' : ''}`}>IoT & Hardware</button>
         </div>
 
         {/* Grid */}
@@ -619,7 +610,7 @@ export default function App() {
               </div>
               
               <div className="project-content">
-                <span className="project-cat-tag">{project.category === 'fullstack' ? 'Full Stack' : project.category === 'ai' ? 'Artificial Intelligence' : 'IoT & Hardware'}</span>
+                <span className="project-cat-tag">{project.category === 'fullstack' ? 'Full Stack' : 'Artificial Intelligence'}</span>
                 <div className="project-title-box">
                   <h3>{project.title}</h3>
                 </div>
@@ -631,8 +622,8 @@ export default function App() {
                   ))}
                 </div>
 
-                <div className="project-links">
-                  {project.deployUrl && (
+                {project.deployUrl && (
+                  <div className="project-links">
                     <a href={project.deployUrl} target="_blank" rel="noopener noreferrer" className="project-link primary-link">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
@@ -641,14 +632,8 @@ export default function App() {
                       </svg>
                       Live Demo
                     </a>
-                  )}
-                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="project-link">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-                    </svg>
-                    Source Code
-                  </a>
-                </div>
+                  </div>
+                )}
               </div>
             </article>
           ))}
@@ -1037,6 +1022,16 @@ export default function App() {
                     </div>
                     <p className="cv-project-desc">
                       Developed learning ecosystem involving badges, XP levels, student quests, leaderboards, and mentorship connections.
+                    </p>
+                  </div>
+
+                  <div className="cv-project-item">
+                    <div className="cv-project-meta">
+                      <span>OpenClaw Clone</span>
+                      <span className="cv-project-tech">Bun, JavaScript, AI Agents</span>
+                    </div>
+                    <p className="cv-project-desc">
+                      Developed a modern clone of the Captain Claw game engine using Bun, featuring custom AI agents for automated playtesting.
                     </p>
                   </div>
 
